@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Travel Safety Chat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> <!-- same folder -->
+</head>
+<body>
+    <header>
+        <h1>🚨 AI Travel Safety Assistant</h1>
+        <p>Get instant guidance for late-night travel emergencies.</p>
+    </header>
+
+    <!-- Emergency tips above chat -->
+    <section class="emergency-info">
+        <h2>Important Tips Before Chatting</h2>
+        <ul>
+            <li>Share your live location with a trusted contact.</li>
+            <li>Keep emergency numbers saved.</li>
+            <li>Travel in well-lit or populated areas when possible.</li>
+            <li>Stay calm and think before acting.</li>
+        </ul>
+    </section>
+
+    <!-- Chat box -->
+    <main>
+        <div class="chat-container">
+            <div id="chat-box"></div>
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Type your emergency...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script> <!-- same folder -->
+</body>
+</html>
